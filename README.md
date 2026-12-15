@@ -2,7 +2,7 @@
 
 <img src="assets/logo-sparkle.svg" width="128" alt="Uhtml-Lit logo" />
 
-# UhtmlLit
+# Uhtml-Lit
 
 现代化的 Python `unittest` HTML 测试报告生成器，支持全屏报告 UI、统计图表、截图附件、详情展开、主题切换、页面截图和 PDF 打印。
 
